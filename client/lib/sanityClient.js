@@ -1,7 +1,7 @@
 import sanityClient from '@sanity/client'
 
 export const client = sanityClient({
-  projectId: 'nw03is8d',
+  projectId: '6pcp9wya',
   dataset: 'production',
   apiVersion: 'v1',
   token:
