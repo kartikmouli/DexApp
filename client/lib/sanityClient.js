@@ -4,7 +4,6 @@ export const client = sanityClient({
   projectId: 'yq7gabb5' ,
   dataset: 'production',
   apiVersion: 'v1',
-  token:
-    'REMOVED',
+  token:'REMOVED',
   useCdn: false,
 })
